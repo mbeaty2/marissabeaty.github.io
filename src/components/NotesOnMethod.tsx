@@ -32,10 +32,10 @@ const EXPERIENCE: ExperienceItem[] = [
     year: '2024',
     role: 'Associate Lecturer',
     org: 'University of the Arts London',
-    line: 'Teaching data science and AI to undergraduate and graduate cohorts.',
+    line: "Teaching data science and AI to undergraduate and graduate cohorts, a role I'm still in today.",
   },
   {
-    year: '2021',
+    year: '2020',
     role: 'Programme Manager',
     org: 'University of Wisconsin–Madison',
     line: 'Coordinating budget, partners, and delivery for a federally funded programme.',
